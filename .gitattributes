@@ -1,0 +1,2 @@
+# Skills source must use LF for reproducible cross-platform package builds
+.claude/skills/** text eol=lf

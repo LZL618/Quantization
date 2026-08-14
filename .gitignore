@@ -1,0 +1,37 @@
+.env
+.env.*
+!.env.example
+!.env.production.example
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+.idea/
+.vscode/
+
+# Runtime state, datasets and generated workspaces
+data/
+tmp/
+ch_docs/
+public/uploads/
+public/generated/
+*.sqlite*
+*.db
+*.log
+*.pid
+
+# Local credentials and deployment artifacts
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
